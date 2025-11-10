@@ -1,0 +1,437 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    overflow-x: hidden;
+    width: 100%;
+}
+body{
+    overflow-x: hidden;
+}
+#section{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: capitalize;
+    width: 100vw;
+    height: 100vh;
+    background-color: #eed0ff;
+    
+    
+   
+}
+.section1{
+    overflow: hidden;
+    height: 30rem;
+    width: 70rem;
+    background-color:#3B7863;
+    padding: 5rem 2rem;
+    position: absolute;
+    top: 2rem;
+    left: 3rem;
+    color: white;  
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.section1:hover{
+    background-color: black;
+}
+.heading h2{
+   position: absolute;
+   top: 0.5rem;
+   left:2rem;  
+}
+.heading h2:hover{
+    background: linear-gradient(to left,pink,white);
+    background-clip: text;
+    color: transparent;
+
+}
+.heading{
+  display: flex;
+  gap: 5rem;
+}
+.heading h3{
+    position: relative;
+    top: -4.5rem;
+    left: 10rem;
+}
+.heading h3:hover{
+    text-decoration: underline;
+    padding: 1rem ;
+}
+.icon{
+    display: flex;
+    gap: 3rem;
+    position: absolute;
+    left: 60rem;
+    top:0.5rem;
+    font-size: 1.3rem;
+    
+}
+.icon i:nth-child(1):hover{
+    color: transparent;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url("https://i.pinimg.com/736x/45/f8/cd/45f8cda5a419e0f7ca4b3dec627601aa.jpg");
+    background-color: rgb(0,0,0,0.4);
+    padding: 1rem;
+    border-radius: 2rem;
+}
+
+#mainheading{
+    perspective: 200rem;
+}
+#mainheading h1{
+    position: absolute;
+    left:18rem;
+    top: 19rem;
+    text-transform:uppercase;
+    font-size: 15rem;
+    background: linear-gradient(to left,rgb(244, 242, 242),rgb(151, 151, 225));
+    background-clip: text;
+    color: transparent;
+    transform: rotate(5deg);
+    
+    
+}
+.left h3,p{
+    position: relative;
+    top:-10rem;
+    left:-1rem;
+
+}
+.right h3{
+    position: relative;
+    left: 59rem;
+    top:-9rem;
+}
+.right p1{
+    position: relative;
+    left: 58rem;
+    top:-8rem;
+}
+.right h4,p2{
+    position: relative;
+    left: 58rem;
+    top: -3rem;
+}
+.right button{
+    padding: 1rem 3rem;
+    text-transform: capitalize;
+    margin-left: 19rem;
+    margin-top: 3rem;
+    border: none;
+    background-color: rgb(0,0,0,0.5);
+    color: white;
+}
+.right button:hover{
+    border-radius: 2rem;
+    background-color: bisque;
+}
+.img{
+    width: 16rem;
+    height: 17rem;
+    position: relative;
+    top: -20rem;
+    left: 24rem;
+    animation: sd;
+    background-color: transparent;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    background-size: cover;
+    background-position: center;
+}
+@keyframes sd {
+    0%{background-image: url("https://www.pngmart.com/files/23/Earbuds-PNG-Isolated-File.png" );}
+     20%{background-image: url("https://static.vecteezy.com/system/resources/previews/047/085/327/non_2x/ear-pods-on-transparent-background-png.png");}
+     50%{background-image: url("https://www.pngmart.com/files/23/Earbuds-PNG-Isolated-File.png");}
+     75%{background-image: url("https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_676b1c85-3215-448e-a16f-2ffa0b29078f.png?v=1668420646");}
+     85%{background-image: url("https://static.vecteezy.com/system/resources/previews/046/786/987/non_2x/transparent-white-earbud-design-free-png.png");}
+     95%{transform: scale(1.1);}
+    
+}
+
+#mainheading h1{
+    position: absolute;
+    left:13rem;
+    top:3rem;
+    font-size: 12rem;
+    transform: rotate(-5deg);
+}
+
+.img{
+    width: 16rem;
+    height: 17rem;
+    position: relative;
+    top: -21rem;
+    left: 24rem;
+}
+.left h3{
+    position: relative;
+    top:-10rem;
+    left:1rem;
+
+}
+.left p{
+    position: relative;
+    top: -5rem;
+}
+.right h3{
+    position: relative;
+    left: 58rem;
+    top:-8rem;
+}
+.right p1{
+    position: relative;
+    left: 57rem;
+    top:-7rem;
+}
+.right h4{
+    position: relative;
+    left: 58rem;
+    top: -4rem;
+}
+.right p2{
+    position: relative;
+    left: 57rem;
+    top: -5rem;
+}
+.left h3{
+    position: relative;
+    top:4rem;
+    left:-1rem;
+
+}
+.left p{
+    position: relative;
+    top:16rem;
+    left:-1rem;
+
+} 
+.mainpart img{
+    margin: 2rem;
+    background-size: cover;
+    width: 30rem;
+    padding: 5rem;
+    position: relative;
+    left: 4rem;
+    top: 0rem;
+    animation: rs;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    
+}
+@keyframes rs{
+    0%{transform: scale(0.5);}
+    25%{transform: scale(1.1);}
+    50%{transform: translatex(-30rem);}
+    75%{transform: translatey(5rem);}
+    
+}
+.mainpart h1{
+    color: #50836f;
+   text-transform: capitalize;
+   position: relative;
+   left: 5rem;
+   top: -3rem;
+
+}
+.mainpart h2{
+    text-transform: capitalize;
+    position: relative;
+   left: 9rem;
+   top: -2rem;
+}
+.mainpart p{
+    text-transform: capitalize;
+    position: relative;
+    left: 9rem;
+    top: -1rem;
+    
+}
+.mainsecond h1{
+    color: #4e7765;
+    text-transform: capitalize;
+    position: relative;
+    top: -35rem;
+    left: 45rem;
+}
+.mainsecond h2{
+    text-transform: capitalize;
+    position: relative;
+    top: -34rem;
+    left: 50rem;
+}
+.mainsecond p{
+    text-transform: capitalize;
+    position: relative;
+    top: -33rem;
+    left: 48rem;
+}
+.mainsecond img{
+    width: 12rem;
+    position: relative;
+    top: -30rem;
+    left: 50rem;
+    animation: rr;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+   
+}
+
+@keyframes rr {
+    0%{transform: scale(0.5);}
+    25%{transform: scale(1.1);}
+    50%{transform: translatex(30rem);}
+    75%{transform: translatey(5rem);}
+    
+}
+.mainthird img{
+    width: 15rem;
+    position: relative;
+    top: -20rem;
+    left: 10rem;
+    animation: rp;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+   
+}
+
+@keyframes rp {
+    0%{transform: scale(0.5);}
+    25%{transform: scale(1.2);}
+    
+    
+}
+
+.mainthird h1{
+    color: #50836f;
+   text-transform: capitalize;
+   position: relative;
+   left: 5rem;
+   top: -17rem;
+
+}
+.mainthird h2{
+    text-transform: capitalize;
+    position: relative;
+   left: 9rem;
+   top: -16rem;
+}
+.mainthird p{
+    text-transform: capitalize;
+    position: relative;
+    left: 9em;
+    top: -15em;
+    
+}
+.mainpart2 h1{
+    color: #4e7765;
+    text-transform: capitalize;
+    position: relative;
+    top: -43rem;
+    left: 43rem;
+}
+.mainpart2  h2{
+    text-transform: capitalize;
+    position: relative;
+    top: -41rem;
+    left: 48rem;
+}
+.mainpart2  p{
+    text-transform: capitalize;
+    position: relative;
+    top: -40rem;
+    left: 48rem;
+}
+.mainpart2  img{
+    width: 15rem;
+    position: relative;
+    top: -38rem;
+    left: 50rem;
+    animation: rd;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes rd {
+    0%{transform: scale(0.5);}
+    25%{transform: scale(1.2);}
+    
+    
+}
+@media (max-width:600px) {
+     .img{
+    width: 16rem;
+    height: 17rem;
+    position: relative;
+    top: -20rem;
+    left: 24rem;
+} 
+
+ .mainpart h1{
+    color: #50836f;
+   text-transform: capitalize;
+   position: relative;
+   left: 50rem;
+   top: -3rem;
+
+}
+.mainpart h2{
+    text-transform: capitalize;
+    position: relative;
+   left: -2rem;
+   top: -3em;
+}
+.mainpart p{
+    text-transform: capitalize;
+    position: relative;
+    left: 14em;
+    top: -3em;
+    
+}
+    #section{
+    width: 100vw;
+    height: 65vh;
+    }
+    
+    .section1{
+    height: 33vh;
+    width: 100vw;
+    background-color:#3B7863;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    font-size: 0.5rem;
+    
+    }
+    .heading {
+        display:inline-flex;
+        gap: 0.6rem;
+    }
+    .heading h3{
+    position: relative;
+    top: -4.4rem;
+    left: 6rem;
+}
+    .icon{
+    display: flex;
+    gap: 2rem;
+    position: absolute;
+    left: 23rem;
+    top:0.5rem;
+    
+}
+#mainheading h1{
+    font-size: 5rem;
+    position: absolute;
+    left: 2rem;
+    top: 5rem;
+}
+.right button{
+    position: absolute;
+    left: -11rem;
+    top: 5rem;
+}
+}
+
+
